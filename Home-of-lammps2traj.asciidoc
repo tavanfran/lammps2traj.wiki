@@ -1,0 +1,4 @@
+Welcome to the lammps2traj wiki!
+This scripts have been developed by Tavanti Francesco in March 2020. 
+Please, report any issue with these scripts.
+Enjoy!
